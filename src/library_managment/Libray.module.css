@@ -1,0 +1,449 @@
+
+/* *{
+box-sizing: border-box;
+margin: 0%;
+padding: 0%;
+}
+
+.admin_login {
+    margin-top: 50px;
+    display: block;
+    background-color: rgb(143, 136, 136);
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+ .admin_login  label {
+        display: block;
+        margin-left: 15%;
+        font-weight: 800;
+
+    }
+
+  .admin_login  input {
+        margin-left: 15%;
+        width: 70%;
+    }
+
+  .admin_login  button {
+        background-color: rgb(48, 48, 153);
+        padding: 5px 15px;
+        color: white;
+        display: flex;
+        margin-top: 30px;
+        justify-self: center;
+        border-radius: 3px;
+    }
+
+.btn_singup{
+    display: flex;
+    gap: 10px;
+    justify-self: center;
+}
+
+.header {
+    padding: 20px;
+
+
+
+}
+
+.available_book{
+    display: flex;
+    background-color: rgb(78, 78, 177);
+    justify-self: center;
+    padding: 10px;
+    width: 200px;
+    margin-bottom: 50px;
+}
+.available_book button{
+    background-color: rgb(78, 78, 177);
+    font-size: large;
+    font-weight: 900;
+}
+
+.book_content {
+    border-radius: 5px;
+    color: white;
+   margin: 20px 10%;
+ 
+
+ 
+}
+.book_list{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+
+ 
+
+.navWraper{
+background-color: rgb(131, 131, 172);
+display: flex;
+justify-content: space-between;
+justify-items: center;
+padding: 30px;
+}
+
+.navWraper h1{
+    color: white;
+    font-size: x-large;
+    font-weight: 900;
+}
+  
+
+
+.nav_content div{
+    display: flex;
+    gap: 10px;
+    color: white;
+    font-size: large;
+    font-weight: 700;
+}
+.book_info {
+    
+    border: 1px solid rgb(177, 165, 165);
+    display: flex;
+    margin-bottom: 0px;
+    margin-left: 3px;
+    margin-right: 3px;
+    background-color: rgb(224, 207, 207);
+    padding: 4px;
+    border-radius: 10px;
+    color: black;
+    font-size: large;
+    margin-bottom: 2px;
+    padding: 10px;
+
+   
+}
+.book_info button{
+    display: flex;
+    margin-left: auto;
+    margin-top: auto;
+    background-color: rgb(84, 84, 217);
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    height: 30px;
+    font-size: larger;
+   
+}
+
+.order_item {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    color: rgb(27, 26, 26);
+    border: 2px solid rgb(244, 240, 240);
+    border-radius: 12px;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 10px;
+
+    .left,
+    .right {
+        
+        flex: 1;
+        text-align: center;
+        align-content: center;
+        font-size: large;
+        font-weight: 700;
+    }
+
+}
+
+.order_item_wraper {
+    margin-top: 30px;
+    background-color: rgb(235, 224, 224);
+    margin-left: 10%;
+    margin-right: 10%;
+    border-radius: 7px;
+    padding: 15px;
+}
+
+.order_item_wraper h1{
+    font-size: larger;
+    text-align: center;
+}
+
+.order_item_wraper button{
+    display: flex;
+    padding: 5px 15px;
+    background-color: rgb(112, 80, 142);
+    margin: 20px 10px;
+    margin-left: auto;
+    border-radius: 5px;
+    color: aliceblue;
+    font-size: large;
+}
+
+.search_bar {
+    margin-left: 30%;
+    margin-right: 30%;
+    margin-bottom: 50px;
+    border: 1px solid rgb(193, 185, 185);
+    color: black;
+    border-radius: 7px;
+
+
+    input {
+        padding: 3px;
+        border-radius: 5px;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:500px){
+    .book_list{
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .nav_content div{
+    display: flex;
+    gap: 10px;
+    color: white;
+    /* font-size: large;
+    font-weight: 700; 
+}
+.navWraper h1{
+    color: white;
+    font-size: x-large;
+     font-weight: 900; 
+}
+} */
+
+
+
+
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+/* NAVBAR */
+
+.navWraper{
+    background-color:rgb(131,131,172);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.navWraper h1{
+    color:white;
+    font-size:24px;
+}
+
+.nav_content div{
+    display:flex;
+    gap:15px;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+}
+
+/* HEADER */
+
+.header{
+    padding:20px;
+}
+
+/* LOGIN */
+
+.admin_login{
+    margin:50px auto;
+    background-color:rgb(143,136,136);
+    border-radius:12px;
+    padding:25px;
+    width:90%;
+    max-width:400px;
+}
+
+.admin_login label{
+    display:block;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.admin_login input{
+    width:100%;
+    padding:6px;
+    margin-top:5px;
+}
+
+.admin_login button{
+    background-color:rgb(48,48,153);
+    padding:8px 20px;
+    color:white;
+    display:block;
+    margin:25px auto 0 auto;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn_singup{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+/* AVAILABLE BOOK BUTTON */
+
+.available_book{
+    background-color:rgb(78,78,177);
+    padding:10px 20px;
+    width:fit-content;
+    margin:20px auto 40px auto;
+    border-radius:6px;
+}
+
+.available_book button{
+    background:transparent;
+    border:none;
+    font-size:18px;
+    font-weight:700;
+    color:white;
+}
+
+/* BOOK CONTENT */
+
+.book_content{
+    margin:20px auto;
+    width:90%;
+    max-width:900px;
+}
+
+/* BOOK GRID */
+
+.book_list{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+/* BOOK CARD */
+
+.book_info{
+    border:1px solid rgb(177,165,165);
+    background-color:rgb(224,207,207);
+    padding:12px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+}
+
+.book_info button{
+    margin-left:auto;
+    background-color:rgb(84,84,217);
+    color:white;
+    border:none;
+    padding:6px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* ORDER LIST */
+
+.order_item_wraper{
+    margin:40px auto;
+    width:90%;
+    max-width:800px;
+    background-color:rgb(235,224,224);
+    border-radius:7px;
+    padding:20px;
+}
+
+.order_item_wraper h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* ORDER ITEM */
+
+.order_item{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    border:2px solid rgb(244,240,240);
+    border-radius:10px;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+.order_item .left,
+.order_item .right{
+    flex:1;
+    text-align:center;
+    font-size:16px;
+    font-weight:600;
+}
+
+.order_item_wraper button{
+    display:block;
+    padding:8px 18px;
+    background-color:rgb(112,80,142);
+    margin:20px auto 0 auto;
+    border:none;
+    border-radius:5px;
+    color:white;
+    font-size:16px;
+}
+
+/* SEARCH BAR */
+
+.search_bar{
+    margin:30px auto;
+    width:90%;
+    max-width:400px;
+    border:1px solid rgb(193,185,185);
+    border-radius:7px;
+    padding:5px;
+}
+
+.search_bar input{
+    width:100%;
+    padding:6px;
+    border:none;
+    outline:none;
+}
+
+.btn_order{
+display: flex;
+}
+
+@media (max-width:500px){
+
+    .book_list{
+        grid-template-columns:1fr;
+    }
+
+    .navWraper{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    .nav_content div{
+        justify-content:center;
+    }
+
+}
